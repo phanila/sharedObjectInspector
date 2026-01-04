@@ -64,6 +64,7 @@ class TestSharedObjectInspector(unittest.TestCase):
         functions = self.inspector.list_exported_functions(so_path)
 
         self.assertEqual(functions, [])
+
     def test_missing_file(self):
         missing_path = os.path.join(self.temp_dir.name, "does_not_exist.so")
 
